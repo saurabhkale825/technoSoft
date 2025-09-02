@@ -1,0 +1,57 @@
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.heading-title {
+  font-size: max(2.5vw, 1.5rem);
+  letter-spacing: 1px;
+}
+
+.heading-description {
+  font-size: max(1vw, 12px);
+  letter-spacing: 1px;
+  word-spacing: 2px; /* fixed */
+}
+
+.login-input-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 5% auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.login-btn {
+  margin-top: 1rem;
+}
+
+.login-page-navigation-container {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.login-page-navigation-container a {
+  color: #000;
+  text-decoration: none;
+}
+
+.login-page-navigation-container a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .login-input-container {
+    margin: 10% auto 5% auto;
+  }
+}
+
+@media (max-width: 460px) {
+  .login-input-container {
+    margin: 10% auto;
+  }
+}

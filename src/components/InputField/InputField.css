@@ -1,0 +1,36 @@
+.field {
+  width: 80%;
+  margin: 3% auto 4% auto;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: space-between;
+  border-bottom: 1px solid black;
+}
+
+.label {
+  font-size: 1.1rem;
+  margin: 1% 0;
+  color: var(--primary);
+}
+.input {
+  width: 100%;
+  min-height: 1.5rem;
+  color: var(--bg);
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+
+.input:focus {
+  border-color: var(--primary);
+  box-shadow: var(--ring);
+}
+.input-error {
+  border-color: var(--danger);
+}
+.error {
+  margin: 2px 2px 0;
+  color: var(--danger);
+  font-size: 12px;
+}
